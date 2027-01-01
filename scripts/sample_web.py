@@ -9,7 +9,7 @@ from inspect_wikipedia import save_rows, split_sentences, summarise
 SOURCES = {
     "ceb": ("HuggingFaceFW/fineweb-2", "ceb_Latn"),
     "war": ("HuggingFaceFW/fineweb-2", "war_Latn"),
-    "tl": ("HuggingFaceFW/fineweb-2", "tgl_Latn"),
+    "tl": ("HuggingFaceFW/fineweb-2", "fil_Latn"),
     "en": ("HuggingFaceFW/fineweb", "default"),
 }
 SENTENCES_PER_LANGUAGE = 200

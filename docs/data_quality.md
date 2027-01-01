@@ -20,3 +20,16 @@ Target: 45/50 (90%). Version 3 Cebuano did not meet it. Rule changes stopped aft
 - The language filter relies on common function words, so very short or heavily mixed text is underrepresented.
 - Sentence labels include AI-assisted judgments. They are not independent human verification. Native-speaker review is still needed.
 - Samples are small (30 to 50 rows), so each percentage has a wide margin of error.
+
+## Waray sources from HPLT 2.0 (sentence check, up to 5 per website)
+
+Result: 100 sentences checked; 85 usable, 12 not usable, 3 unsure. Of the usable ones, 58 H, 25 S, 2 unclear.
+Labeling: AI-assisted (ChatGPT), checking the supplied sentences and two websites. No native-speaker validation.
+
+- Keep for training, mostly H: medjugorje.org, isumat.com, bomboradyo.com, archives.pia.gov.ph, borongandiocese.org, tacloban.gov.ph, catbalogan.gov.ph, iamd1.wordpress.com, rmn.ph, news.pia.gov.ph, ueliserio.work, sagupasb.wordpress.com, theprwcblogs.blogspot.com
+- Keep for training, with S: northernsamar.gov.ph, zamboangajournal.blogspot (both addresses count as one source), sanroque-nsamar.gov.ph (caution), calbayogjournal.com, warayblogger.com
+- On hold: pamughaton.wordpress.com (language and variety uncertain)
+- Left out: unicode.org (garbled translation)
+
+Reuse rights for these websites have not yet been verified. Do not redistribute their text.
+Five sentences per website is too few to estimate a website's error rate.
